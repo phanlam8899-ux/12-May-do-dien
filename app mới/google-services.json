@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "611705727068",
+    "firebase_url": "https://dodien-tobangocnam-default-rtdb.firebaseio.com",
+    "project_id": "dodien-tobangocnam",
+    "storage_bucket": "dodien-tobangocnam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611705727068:android:186f3980c6c7a800991e99",
+        "android_client_info": {
+          "package_name": "com.phanlam.maydodien"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "611705727068-3o51k0r5hlvbn419ihibc9a4g2jihtmr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoPOLjgFXmY5jNaOKtPglXp2PakGGiBew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "611705727068-3o51k0r5hlvbn419ihibc9a4g2jihtmr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
